@@ -142,6 +142,9 @@ Run the benchmark directly from the **Evaluations** tab in the web app or via `a
 │   ├── scripts/run_week1.py        # CLI ingestion & hybrid retrieval demo
 │   └── tests/                      # test_parser.py, test_agent.py
 ├── .env.example
+├── .gitignore                      # Ignores .env*, data/week1_index.json, data/last_eval.json
+├── LICENSE                         # Apache License 2.0
+├── README.md
 └── package.json
 ```
 
@@ -201,12 +204,13 @@ python evals/run_ragas.py --dataset data/eval_dataset.json
 
 ## Environment Variables
 
-Configure these in `.env` (never commit secrets — `.env` is ignored via `.gitignore`):
+Configure these in `.env` (never commit secrets — `.env*` and local runtime files `data/week1_index.json` / `data/last_eval.json` are ignored via `.gitignore`):
 
 | Variable | Required | Description |
 | --- | --- | --- |
 | `GEMINI_API_KEY` | Yes | Server-side key for document parsing, `gemini-embedding-2`, re-ranking, agent generation, and evaluation judging. |
 | `APP_URL` | Optional | Public URL where the web app is hosted. |
+| `TAVILY_API_KEY` | Optional (Python stack) | Optional Tavily API key for web search fallback in `agentic-gemini-rag/`. |
 | `QDRANT_URL` | Python stack | Qdrant server URL (default `http://localhost:6333`). |
 | `QDRANT_API_KEY` | Optional | API key for managed Qdrant Cloud instances. |
 | `QDRANT_COLLECTION` | Optional | Qdrant collection name (default `week1_hybrid_docs`). |
@@ -253,4 +257,4 @@ python3 -m py_compile \
 
 ## License
 
-Apache-2.0
+Licensed under the [Apache License 2.0](./LICENSE).
