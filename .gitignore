@@ -6,3 +6,5 @@ coverage/
 *.log
 .env*
 !.env.example
+data/week1_index.json
+data/last_eval.json
