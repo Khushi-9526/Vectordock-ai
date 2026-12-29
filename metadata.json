@@ -1,0 +1,6 @@
+{
+  "name": "VectorDock",
+  "description": "Week 1 layout-aware PDF ingestion, hybrid dense and sparse retrieval, and re-ranking workbench for agentic RAG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

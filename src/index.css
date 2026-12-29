@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-canvas: #F8FAFC;
+  --color-surface: #FFFFFF;
+  --color-subtle: #F1F5F9;
+  --color-ink: #0F172A;
+  --color-muted: #475569;
+  --color-quiet: #64748B;
+  --color-line: #E2E8F0;
+  --color-accent: #1D4ED8;
+  --color-accent-hover: #1E40AF;
+  --color-accent-soft: #EFF6FF;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Crisp Markdown & GFM table rendering inside document & chunk previews */
+.rag-markdown {
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: #1E293B;
+}
+
+.rag-markdown h1 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #0F172A;
+  margin: 0 0 0.75rem 0;
+  letter-spacing: -0.02em;
+}
+
+.rag-markdown h2 {
+  font-size: 1.08rem;
+  font-weight: 600;
+  color: #0F172A;
+  margin: 1.25rem 0 0.5rem 0;
+  letter-spacing: -0.01em;
+}
+
+.rag-markdown h3 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #0F172A;
+  margin: 1rem 0 0.4rem 0;
+}
+
+.rag-markdown p {
+  margin: 0 0 0.75rem 0;
+}
+
+.rag-markdown p:last-child {
+  margin-bottom: 0;
+}
+
+.rag-markdown ul, .rag-markdown ol {
+  margin: 0.5rem 0 0.75rem 1.25rem;
+  list-style: disc;
+}
+
+.rag-markdown li {
+  margin-bottom: 0.3rem;
+}
+
+.rag-markdown strong {
+  font-weight: 600;
+  color: #0F172A;
+}
+
+.rag-markdown code {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  background-color: #F1F5F9;
+  color: #0F172A;
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+}
+
+.rag-markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.75rem 0 1rem 0;
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+  border: 1px solid #E2E8F0;
+  background-color: #FFFFFF;
+}
+
+.rag-markdown thead th {
+  background-color: #F8FAFC;
+  color: #334155;
+  font-weight: 600;
+  text-align: left;
+  padding: 0.55rem 0.75rem;
+  border-bottom: 1px solid #CBD5E1;
+  white-space: nowrap;
+}
+
+.rag-markdown tbody td {
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid #E2E8F0;
+  color: #1E293B;
+  vertical-align: top;
+}
+
+.rag-markdown tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.rag-markdown tbody tr:hover {
+  background-color: #F8FAFC;
+}
+
+.rag-markdown mark {
+  background-color: #DBEAFE;
+  color: #1E3A8A;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+
+/* Compact variant for result cards */
+.rag-markdown-compact {
+  font-size: 0.84rem;
+  line-height: 1.55;
+}
+
+.rag-markdown-compact table {
+  font-size: 0.75rem;
+  margin: 0.5rem 0;
+}
+
+.rag-markdown-compact thead th,
+.rag-markdown-compact tbody td {
+  padding: 0.38rem 0.55rem;
+}
